@@ -1,2 +1,3 @@
 - [ ] docs: package to generate documentation with [nixdoc](https://github.com/nix-community/nixdoc/)
 - [ ] tests: create some tests
+- [ ] stdin: add `nu --stdin` so input works
